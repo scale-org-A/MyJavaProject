@@ -1,0 +1,66 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github
+.gitlab-ci.yml
+
+# IDE
+.idea
+.vscode
+.eclipse
+*.iml
+*.iws
+*.ipr
+
+# Build artifacts
+target/
+build/
+*.jar
+*.war
+
+# Dependencies
+node_modules/
+mcp-server/node_modules/
+mcp-server/dist/
+
+# Environment & Config
+.env
+.env.local
+.env.production
+.secrets
+.claude/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Testing
+src/test/
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Done tracking (動態生成的檔案，不需要包含)
+src/main/resources/done.txt
+
+# URL 列表檔案需要保留，用於爬蟲
+# src/main/resources/urls.json.txt
+# src/main/resources/taipei-sights-urls.json
+
+# Misc
+nul
+TestCrawler.java
